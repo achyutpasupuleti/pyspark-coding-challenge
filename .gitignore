@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.sparkStaging/
+.DS_Store
+*.iml
+*.idea/
